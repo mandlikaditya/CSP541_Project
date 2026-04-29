@@ -1,0 +1,6 @@
+node_modules/
+frontend/dist/
+backend/.env
+.DS_Store
+*.log
+.env
